@@ -1,4 +1,3 @@
-## Prva nedelja:
 * Dodat je Editor nivoa
 * Dodata je mogucnost cuvanja nivoa u fajlove kao i ucitavanja tih fajlova
 
