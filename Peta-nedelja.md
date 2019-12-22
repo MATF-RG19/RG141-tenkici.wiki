@@ -10,3 +10,4 @@
 
 Uradjen je 3d model tenka sledece nedelje cu pokusati da dodam da se iscrtava to kako bi ispolirao igru , takodje cu uraditi 3d model drveta i pokusati da napravim svoje teksture i ubacicu svetlo u igru.
 Tj sledeca nedelja ce ukljuciti modele u fazi igranja cime ce igra biti gotova.
+(Teksture koje se trenutno koriste su nadjene sa google images)
